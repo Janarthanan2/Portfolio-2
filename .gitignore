@@ -1,0 +1,12 @@
+node_modules
+dist
+.vercel
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db
+Data science - Janarthanan V K.docx
+
+.vercel
+.env*
